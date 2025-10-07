@@ -1,4 +1,4 @@
-<img width="768" height="107" alt="logo" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/tree/main/wikiImage/logo" />
+<img width="768" height="107" alt="logo" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/main/wikiImage/logo.png" />
 
 Mindustry，由[AnukenDev](./AnukenDev是谁？)制作，是一款混合了**自动化，塔防和RTS**的游戏
 
