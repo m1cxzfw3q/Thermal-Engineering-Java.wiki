@@ -1,4 +1,4 @@
-<img width="446" height="365" alt="image" src="https://github.com/user-attachments/assets/b999a6b7-1c2a-4479-9c70-d8415ae3235a" />
+<img width="768" height="107" alt="logo" src="https://github.com/user-attachments/assets/1f79e2e9-c74d-4a9a-a614-dca9113866ad" />
 
 Mindustry，由[AnukenDev](./AnukenDev是谁？)制作，是一款混合了**自动化，塔防和RTS**的游戏
 
