@@ -2,7 +2,7 @@
 -
 在浏览器里搜索Mindustry，找到类似
 
-<img width="475" height="104" alt="image" src="" />
+<img width="475" height="104" alt="image" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image.png" />
 
 这个东西的网址或者输入[这个网址](https://mindustrygame.github.io/)，点击跳转后应该会进入到这一个界面：
 
