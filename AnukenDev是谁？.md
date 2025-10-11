@@ -4,4 +4,4 @@ AnukenDev，别名Anuken，Anuke，臭猫
 
 **是Mindustry及其引擎[Arc引擎](https://github.com/Anuken/Arc)的制作者**
 
-[返回至主页](./Home)
+[返回至主页](./中文(简体)Wiki首页)
