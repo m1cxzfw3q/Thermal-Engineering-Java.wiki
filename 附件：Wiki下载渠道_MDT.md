@@ -1,11 +1,18 @@
-Mindustry原版(PC)
-* TODO
-
-Mindustry原版(PC)(Jar文件)
-* TODO
+Mindustry原版(PC)(Zip文件)
+* [V7 146](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/Mindustry/pc/[Windows][v146]Mindustry.zip)
+* [V8 147](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/Mindustry/pc/[Windows][v147]Mindustry.zip)
+* [V8 149](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/Mindustry/pc/[Windows][v149]Mindustry.zip)
+* [V8 150.1](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/Mindustry/pc/[Windows][v150.1]Mindustry.zip)
+* [V8 151.1](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/Mindustry/pc/[Windows][v151.1]Mindustry.zip)
+* [V8 152.2](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/Mindustry/pc/[Windows][v12.25]Mindustry.zip)
 
 Mindustry原版(PE)
-* TODO
+* [V7 146](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/Mindustry/pe/[Android][v146]Mindustry.apk)
+* [V8 147](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/Mindustry/pe/[Android][v147]Mindustry.apk)
+* [V8 149](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/Mindustry/pe/[Android][v149]Mindustry.apk)
+* [V8 150.1](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/Mindustry/pe/[Android][v150.1]Mindustry.apk)
+* [V8 151.1](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/Mindustry/pe/[Android][v151.1]Mindustry.apk)
+* [V8 152.2](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/Mindustry/pe/[Android][v12.25]Mindustry.apk)
 
 MindustryX(PC)(Jar文件)[什么是MindustryX？(下载mdtX前必看)](./什么是MindustryX？)
 * [2025.09.X19](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/MindustryX/pc/MindustryX-2025.09.X19-Desktop.jar)
@@ -19,6 +26,6 @@ MindustryX(Mod)(mdtX特有的mod版，**全客户端兼容**)[什么是Mindustry
 * [2025.09.X19](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/MindustryX/mod/dexed-MindustryX-2025.09.X19.loader.jar)
 * [2025.01.X20](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/MindustryX/mod/dexed-MindustryX-2025.10.X20.loader.jar)
 
-Java17自己找办法下
+Java17自己找办法装，手机不用装
 
 [返回至主页](./中文(简体)Wiki首页)
