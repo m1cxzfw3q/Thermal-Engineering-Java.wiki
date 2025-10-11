@@ -8,8 +8,8 @@ MindustryX的辅助功能极多，其中不乏有一些从学术端传下来的�
 
 **我不推荐及鼓励任何萌新使用MindustryX！下载了MindustryX也不要拿到其他地方炫耀(容易被其他大佬骂)！**
 
-**也不要乱用MindustryX！！MindustryX不是外挂客户端！！没有你想象中的外挂功能！！**
+**也不要乱用MindustryX！！MindustryX不是外挂客户端！！没有你想象中的外挂功能！！更不要把MindustryX当做外挂客户端在其他地方炫耀！！！！！！！！**
 
-**也不要乱用MindustryX！！MindustryX不是外挂客户端！！没有你想象中的外挂功能！！**
+**也不要乱用MindustryX！！MindustryX不是外挂客户端！！没有你想象中的外挂功能！！更不要把MindustryX当做外挂客户端在其他地方炫耀！！！！！！！！**
 
-**也不要乱用MindustryX！！MindustryX不是外挂客户端！！没有你想象中的外挂功能！！**
+**也不要乱用MindustryX！！MindustryX不是外挂客户端！！没有你想象中的外挂功能！！更不要把MindustryX当做外挂客户端在其他地方炫耀！！！！！！！！**
