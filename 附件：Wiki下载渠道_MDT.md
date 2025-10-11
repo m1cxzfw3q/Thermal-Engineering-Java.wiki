@@ -20,3 +20,5 @@ MindustryX(Mod)(mdtX特有的mod版，**全客户端兼容**)[什么是Mindustry
 * [2025.01.X20](https://gh.llkk.cc/https://github.com/m1cxzfw3q/MindustryVersionBackup/blob/main/MindustryX/mod/dexed-MindustryX-2025.10.X20.loader.jar)
 
 Java17自己找办法下
+
+[返回至主页](./中文(简体)Wiki首页)
