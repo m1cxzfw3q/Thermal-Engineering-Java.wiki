@@ -6,17 +6,17 @@
 
 这个东西的网址或者输入[这个网址](https://mindustrygame.github.io/)，点击跳转后应该会进入到这一个界面：
 
-<img width="766" height="917" alt="image" src="https://github.com/user-attachments/assets/57904f30-46da-411f-93d1-34e43813e64b" />
+<img width="766" height="917" alt="image1" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image1.png" />
 
 (如果不是，那大概率是你点错了)
 
 向下滑，找到这个按钮：
 
-<img width="730" height="176" alt="image" src="https://github.com/user-attachments/assets/0d28a98f-251e-4791-afb4-2668d36e9f3f" />
+<img width="730" height="176" alt="image2" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image2.png" />
 
 点击中间的"Download Now"按钮，如果你用的是电脑，应该是以浮窗的形式弹出这个网页：
 
-<img width="658" height="1016" alt="image" src="https://github.com/user-attachments/assets/c4f7e404-aaf2-4731-b819-130e423c89da" />
+<img width="658" height="1016" alt="image3" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image3.png" />
 
 _是不是发现要付款？_**不用的！**
 
@@ -26,7 +26,7 @@ Mindustry可是开源的！
 
 你就会发现：欸，那个付费的选项怎么消失了呢？
 
-<img width="644" height="951" alt="image" src="https://github.com/user-attachments/assets/1839de16-374c-46ff-b685-e3aaa7897e35" />
+<img width="644" height="951" alt="image4" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image4.png" />
 
 进入到这个界面后，你就可以选择适合你设备的版本进行下载啦
 
@@ -37,17 +37,17 @@ Mindustry可是开源的！
 
 输入[这个网址](https://github.com/Anuken/Mindustry)，进入Mindustry的Github仓库界面
 
-<img width="1229" height="815" alt="image" src="https://github.com/user-attachments/assets/eb5a7ca8-579e-4103-8773-b8531be124c3" />
+<img width="1229" height="815" alt="image5" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image5.png" />
 
 找到右下角的"Release"字样，点进去应该会跳转到这个界面
 
-<img width="1147" height="804" alt="image" src="https://github.com/user-attachments/assets/48dc05db-5dc5-4813-a5f5-6b674ac15d13" />
+<img width="1147" height="804" alt="image6" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image6.png" />
 
 _146是目前的最新正式版(v7)，目前，v8(147~152.2)版本仍然是测试版_
 
 在此页面里找到你需要的版本，然后点击Assets字样
 
-<img width="946" height="520" alt="屏幕截图 2025-10-01 220424" src="https://github.com/user-attachments/assets/9f1dc9f0-53ac-4b6c-8ff3-f9ee9d1ce717" />
+<img width="946" height="520" alt="image7" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image7.png" />
 
 然后就可以选择一个你想要的版本进行下载力
 
