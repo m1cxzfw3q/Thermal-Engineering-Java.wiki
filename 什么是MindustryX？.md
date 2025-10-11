@@ -1,4 +1,4 @@
-MindustryX，由WayZer制作，是[学术端](./学术端是什么？)的Fork分支
+MindustryX，由[WayZer](./Wayzer是谁？)制作，是[学术端](./学术端是什么？)的Fork分支
 
 MindustryX的辅助功能极多，其中不乏有一些从学术端传下来的东西。
 
