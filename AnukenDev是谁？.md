@@ -2,7 +2,7 @@
 
 AnukenDev，别名Anuken，Anuke，臭猫
 
-**是Mindustry及其引擎[Arc引擎](https://github.com/Anuken/Arc)的制作者**
+**是Mindustry及其引擎[Arc引擎](https://github.com/Anuken/Arc)的制作者** _补:ARC引擎是LibGDX魔改的_
 
 **致敬传奇鸽子王Anuke TMD还不出瘤液，我都快把星舰写完了👿👿👿👿👿👿👿**
 
