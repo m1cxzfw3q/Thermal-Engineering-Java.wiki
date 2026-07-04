@@ -1,5 +1,7 @@
 下载方法1：itch下载 
 -
+_注：该Wiki此部分的图片为2025年拍摄，请以你那里的最新版本为准_
+
 在浏览器里搜索Mindustry，找到类似
 
 <img width="475" height="104" alt="image" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image.png" />
@@ -33,6 +35,8 @@ Mindustry可是开源的！
 ***
 下载方法2：Github下载
 -
+_注：该Wiki此部分的图片为2025年拍摄，请以你那里的最新版本为准_
+
 **注意：访问Github需要VPN或加速器！**_但是，你能看到这个就证明你已经有一个加速器或者VPN了_
 
 输入[这个网址](https://github.com/Anuken/Mindustry)，进入Mindustry的Github仓库界面
@@ -43,7 +47,9 @@ Mindustry可是开源的！
 
 <img width="1147" height="804" alt="image6" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image6.png" />
 
-_146是目前的最新正式版(v7)，目前，v8(147~152.2)版本仍然是测试版_
+_v146是目前的最新正式版(v7)，目前，v8(v147~v152.2)版本仍然是测试版_
+
+_补：更新时(2026年7月5日)最新正式版为v158.1，v8版本结束测试版阶段，v9版本为be版_
 
 在此页面里找到你需要的版本，然后点击Assets字样
 
@@ -62,16 +68,28 @@ _146是目前的最新正式版(v7)，目前，v8(147~152.2)版本仍然是测�
 **没关系！我为你们特地准备了一份Mindustry的版本合集！且下载速度极快！**
 
 前往[这个页面](./附件：Wiki下载渠道_MDT)就可以选择你想要的版本进行下载了！
+
+_补：这个我好久没更新了，最好别用_
 ***
 
 ***
 启动方式1：安装Java并配置Java环境变量
 -
-首先，下载一份Java安装包
+若是玩过Minecraft或其他需要Java的游戏的应该非常了解这个流程对吧，因为Mindustry是由Java编写的游戏(Minecraft亦是)，所以**需要Java才能运行**
 
-TODO
+_(Java游戏不需要Java那还需要啥)_
 
+_(那C#游戏为什么没有C#也能运行)_
 
+首先，到浏览器中搜索"Java下载"或"JDK下载"_(大小写不用太严谨)_
+
+版本也不是越高越好，我最推荐使用**Java21**或**JDK21**游玩
+
+_(Java与JDK会有细微的差别，但JDK本体内置Java，还会额外附带一些项目开发用的包)_
+
+JDK下载可以去[这个网站](https://www.oracle.com/cn/java/technologies/downloads/)
+
+Java我不太清楚，不过**别去Java官网下Java8**，因为Mindustry近期的版本更新，所以新版(指v147及以上的版本)
 ***
 
 [<-上一篇](./什么是Mindustry？)  下一篇->
