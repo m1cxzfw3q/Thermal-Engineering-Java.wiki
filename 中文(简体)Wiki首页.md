@@ -7,4 +7,4 @@
 * [如何下载并游玩Mindustry?](./如何下载并游玩Mindustry？)
 
 **2.Thermal Engineering模组**
-* [鸽子通知](./)
+* [鸽子通知](./为什么鸽了那么久？)
