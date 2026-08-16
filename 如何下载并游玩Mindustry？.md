@@ -51,6 +51,8 @@ _v146是目前的最新正式版(v7)，目前，v8(v147~v152.2)版本仍然是�
 
 _补：更新时(2026年7月5日)最新正式版为v158.1，v8版本结束测试版阶段，v9版本为be版_
 
+_二补：anuke明确表明v9从未在计划中_
+
 在此页面里找到你需要的版本，然后点击Assets字样
 
 <img width="946" height="520" alt="image7" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image7.png" />
