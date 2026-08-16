@@ -97,13 +97,13 @@ Java我不太清楚，不过**别去Java官网下Java8**，因为Mindustry近期
 
 以Oracle的JDK下载为例，进入网址后，向下滑，找到这里：
 
-<img width="1451" height="918" alt="image" src="https://github.com/user-attachments/assets/289cd3c3-fe18-4b34-81b7-47babb98fbc4" />
+<img width="1451" height="918" alt="image" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image8.png" />
 
 在红框处选择你想要的JDK版本，在绿框处选择你对应的系统
 
 再向下划，下载安装包(tar.gz和zip文件是压缩包文件)
 
-<img width="1248" height="306" alt="image" src="https://github.com/user-attachments/assets/8d13dacc-660d-4280-81a3-cd68c335584f" />
+<img width="1248" height="306" alt="image" src="https://github.com/m1cxzfw3q/Thermal-Engineering-Java/blob/main/wikiImage/2Download/image9.png" />
 
 (此处界面以你们那边显示的为主，因为我用的Windows)
 
