@@ -1,4 +1,4 @@
-欢迎来到Mindustry模组Thermal Engineering的中文Wiki！
+欢迎来到Mindustry模组Thermal Engineering的简中Wiki！
 
 以下是一些内容
 
