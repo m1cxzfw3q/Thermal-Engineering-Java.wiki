@@ -77,6 +77,8 @@ _补：这个我好久没更新了，最好别用_
 ***
 启动方式1：安装Java并配置Java环境变量
 -
+_安卓端的不用看这个，因为安卓系统底层由Kotlin(Java的超集)编写，所以一般会自带Java(残血版，但足够游戏运行了)_
+
 若是玩过Minecraft或其他需要Java的游戏的应该非常了解这个流程对吧，因为Mindustry是由Java编写的游戏(Minecraft亦是)，所以**需要Java才能运行**
 
 _(Java游戏不需要Java那还需要啥)_
@@ -91,7 +93,25 @@ _(Java与JDK会有细微的差别，但JDK本体内置Java，还会额外附带�
 
 JDK下载可以去[这个网站](https://www.oracle.com/cn/java/technologies/downloads/)
 
-Java我不太清楚，不过**别去Java官网下Java8**，因为Mindustry近期的版本更新，所以新版(指v147及以上的版本)
+Java我不太清楚，不过**别去Java官网下Java8**，因为Mindustry近期的版本更新，所以新版(可能是指v147及以上的版本)必须使用Java17才能正常运行！
+
+以Oracle的JDK下载为例，进入网址后，向下滑，找到这里：
+
+<img width="1451" height="918" alt="image" src="https://github.com/user-attachments/assets/289cd3c3-fe18-4b34-81b7-47babb98fbc4" />
+
+在红框处选择你想要的JDK版本，在绿框处选择你对应的系统
+
+再向下划，下载安装包(tar.gz和zip文件是压缩包文件)
+
+<img width="1248" height="306" alt="image" src="https://github.com/user-attachments/assets/8d13dacc-660d-4280-81a3-cd68c335584f" />
+
+(此处界面以你们那边显示的为主，因为我用的Windows)
+
+下载完成后应该不用我多说什么了吧
+
+_要是你还不会安装Java，那你是怎么访问Github的？_
+
+_实在不会可以去搜，也没必要看这Wiki，能来这的肯定都下好mdt等着玩mod了_
 ***
 
-[<-上一篇](./什么是Mindustry？)  下一篇->
+[<-上一篇](./什么是Mindustry？)  下一篇->(未开发)
